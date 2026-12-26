@@ -2,7 +2,7 @@
 
 Browser-based 3D motion showcase editor that turns static design shots into animated product demos—right in your browser, with no external motion software required.
 
-**Live App:** [gerakiinaja.figma.site](https://gerakiinaja.figma.site) · **Case Study:** [dimas.figma.site/projects/motion-showcase](https://dimas.figma.site/projects/motion-showcase)
+**Live App:** [gerakinajaa.figma.site](https://gerakinajaa.figma.site) · **Case Study:** [dimas.figma.site/projects/motion-showcase](https://dimas.figma.site/projects/motion-showcase)
 
 ---
 
